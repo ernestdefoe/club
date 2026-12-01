@@ -1,10 +1,10 @@
 <?php
 
-namespace Ernestdefoe\Club\Access;
+namespace ErnestDefoe\Club\Access;
 
-use Ernestdefoe\Club\Club;
-use Ernestdefoe\Club\Pick;
-use Ernestdefoe\Club\Viewer;
+use ErnestDefoe\Club\Club;
+use ErnestDefoe\Club\Pick;
+use ErnestDefoe\Club\Viewer;
 use Flarum\User\Access\AbstractPolicy;
 use Flarum\User\User;
 

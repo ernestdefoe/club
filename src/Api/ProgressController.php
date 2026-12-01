@@ -1,10 +1,10 @@
 <?php
 
-namespace Ernestdefoe\Club\Api;
+namespace ErnestDefoe\Club\Api;
 
 use Carbon\Carbon;
-use Ernestdefoe\Club\Pick;
-use Ernestdefoe\Club\Viewer;
+use ErnestDefoe\Club\Pick;
+use ErnestDefoe\Club\Viewer;
 use Flarum\Discussion\Discussion;
 use Flarum\Http\RequestUtil;
 use Flarum\User\Exception\PermissionDeniedException;

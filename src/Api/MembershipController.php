@@ -1,10 +1,10 @@
 <?php
 
-namespace Ernestdefoe\Club\Api;
+namespace ErnestDefoe\Club\Api;
 
 use Carbon\Carbon;
-use Ernestdefoe\Club\Club;
-use Ernestdefoe\Club\Viewer;
+use ErnestDefoe\Club\Club;
+use ErnestDefoe\Club\Viewer;
 use Flarum\Foundation\ValidationException;
 use Flarum\Http\RequestUtil;
 use Flarum\Locale\TranslatorInterface;

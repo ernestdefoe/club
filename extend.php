@@ -1,11 +1,11 @@
 <?php
 
-use Ernestdefoe\Club\Access\ClubPolicy;
-use Ernestdefoe\Club\Api;
-use Ernestdefoe\Club\Club;
-use Ernestdefoe\Club\ClubServiceProvider;
-use Ernestdefoe\Club\Pick;
-use Ernestdefoe\Club\SpoilerGate;
+use ErnestDefoe\Club\Access\ClubPolicy;
+use ErnestDefoe\Club\Api;
+use ErnestDefoe\Club\Club;
+use ErnestDefoe\Club\ClubServiceProvider;
+use ErnestDefoe\Club\Pick;
+use ErnestDefoe\Club\SpoilerGate;
 use Flarum\Api\Context;
 use Flarum\Api\Endpoint;
 use Flarum\Api\Resource\DiscussionResource;

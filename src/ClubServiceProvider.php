@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Club;
+namespace ErnestDefoe\Club;
 
 use Flarum\Foundation\AbstractServiceProvider;
 

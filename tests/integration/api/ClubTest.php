@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Club\Tests\integration\api;
+namespace ErnestDefoe\Club\Tests\integration\api;
 
 use Carbon\Carbon;
 use Flarum\Discussion\Discussion;

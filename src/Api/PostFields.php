@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Club\Api;
+namespace ErnestDefoe\Club\Api;
 
-use Ernestdefoe\Club\Pick;
-use Ernestdefoe\Club\SpoilerGate;
+use ErnestDefoe\Club\Pick;
+use ErnestDefoe\Club\SpoilerGate;
 use Flarum\Api\Context;
 use Flarum\Api\Schema;
 use Flarum\Foundation\ValidationException;

@@ -22,6 +22,9 @@
         "flarum/core": "^2.0",
         "ernestdefoe/marquee": "^1.6"
     },
+    "conflict": {
+        "ernestdefoe/marquee": "<1.26.4"
+    },
     "extra": {
         "flarum-extension": {
             "title": "Club",
@@ -37,12 +40,13 @@
     "prefer-stable": true,
     "autoload": {
         "psr-4": {
-            "Ernestdefoe\\Club\\": "src/"
-        }
+            "ErnestDefoe\\Club\\": "src/"
+        },
+        "files": ["compat.php"]
     },
     "autoload-dev": {
         "psr-4": {
-            "Ernestdefoe\\Club\\Tests\\": "tests/"
+            "ErnestDefoe\\Club\\Tests\\": "tests/"
         }
     },
     "require-dev": {

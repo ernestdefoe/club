@@ -1,10 +1,10 @@
 <?php
 
-namespace Ernestdefoe\Club\Api;
+namespace ErnestDefoe\Club\Api;
 
 use Carbon\Carbon;
-use Ernestdefoe\Club\Club;
-use Ernestdefoe\Club\Viewer;
+use ErnestDefoe\Club\Club;
+use ErnestDefoe\Club\Viewer;
 use Flarum\Api\Context;
 use Flarum\Api\Endpoint;
 use Flarum\Api\Resource\AbstractDatabaseResource;

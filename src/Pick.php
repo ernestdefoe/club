@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Club;
+namespace ErnestDefoe\Club;
 
 use Carbon\Carbon;
-use Ernestdefoe\Marquee\Media;
+use ErnestDefoe\Marquee\Media;
 use Flarum\Database\AbstractModel;
 use Flarum\Discussion\Discussion;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
