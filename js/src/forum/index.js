@@ -1,7 +1,5 @@
 import app from 'flarum/forum/app';
 import { extend, override } from 'flarum/common/extend';
-import Model from 'flarum/common/Model';
-import Discussion from 'flarum/common/models/Discussion';
 import Post from 'flarum/common/models/Post';
 import Button from 'flarum/common/components/Button';
 import LinkButton from 'flarum/common/components/LinkButton';
@@ -10,21 +8,14 @@ import CommentPost from 'flarum/forum/components/CommentPost';
 import DiscussionPage from 'flarum/forum/components/DiscussionPage';
 import DiscussionControls from 'flarum/forum/utils/DiscussionControls';
 import IndexSidebar from 'flarum/forum/components/IndexSidebar';
-import { Club, Pick } from './models';
 import ClubPanel from './components/ClubPanel';
 import spoilerNotice from './components/SpoilerNotice';
 import { replySection } from './schedule';
 import { t, text, sectionName } from './util';
 
+export { default as extend } from './extend';
+
 app.initializers.add('ernestdefoe-club', () => {
-  app.store.models.clubs = Club;
-  app.store.models['club-picks'] = Pick;
-
-  app.routes.clubs = { path: '/clubs', component: () => import('./components/ClubsPage') };
-  app.routes.club = { path: '/clubs/:id', component: () => import('./components/ClubPage') };
-
-  Discussion.prototype.clubPick = Model.hasOne('clubPick');
-
   // A closed reply arrives without its text; never hand Mithril undefined.
   override(Post.prototype, 'contentHtml', function (original) {
     return this.attribute('clubClosed') ? '' : original();
